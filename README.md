@@ -6,7 +6,6 @@ technologies. I enjoy building practical solutions, learning new
 technologies, and exploring the intersection of software, AI, and embedded
 systems.
 
-
 ## 🔗 Projects
 
 ### 📚 AI Study Buddy
@@ -24,12 +23,10 @@ systems.
 🌐 [Live App](https://careerupdates.vercel.app/)  
 💻 [GitHub Repository](https://github.com/vaishnaviteja05/CareerUpdates)
 
-
 ## 🛠️ Skills
 
 Python • SQL • C • React • TypeScript • REST APIs • Git • GitHub  
 Generative AI • Machine Learning • NLP • Supabase • MongoDB • ESP32 • IoT
-
 
 ## 🤝 Connect With Me
 
