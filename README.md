@@ -6,7 +6,6 @@ technologies. I enjoy building practical solutions, learning new
 technologies, and exploring the intersection of software, AI, and embedded
 systems.
 
----
 
 ## 🔗 Projects
 
@@ -25,16 +24,15 @@ systems.
 🌐 [Live App](https://careerupdates.vercel.app/)  
 💻 [GitHub Repository](https://github.com/vaishnaviteja05/CareerUpdates)
 
----
 
 ## 🛠️ Skills
 
 Python • SQL • C • React • TypeScript • REST APIs • Git • GitHub  
 Generative AI • Machine Learning • NLP • Supabase • MongoDB • ESP32 • IoT
 
----
 
 ## 🤝 Connect With Me
 
 - [LinkedIn](www.linkedin.com/in/vaishnavi-teja)
 - [GitHub](https://github.com/vaishnaviteja05)
+- [Email](vaishnaviteja8052@gmail.com)
