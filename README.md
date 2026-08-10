@@ -6,17 +6,11 @@ technologies. I enjoy building practical solutions, learning new
 technologies, and exploring the intersection of software, AI, and embedded
 systems.
 
-## 🔗 Projects
+## 🟢 Live
 
-### 📚 AI Study Buddy
-🌐 [Live App](https://study-buddy-online-ungxfdzlmgsdvxsne228xx.streamlit.app/) &nbsp; | &nbsp; 💻 [GitHub](https://github.com/vaishnaviteja05/study-buddy-online)
-
-### 🚨 FallAlert
-🌐 [Live App](https://fall-alert.vercel.app/) &nbsp; | &nbsp; 💻 [GitHub](https://github.com/vaishnaviteja05/IoT-FallAlert)
-
-### 💼 CareerUpdates
-🌐 [Live App](https://careerupdates.vercel.app/) &nbsp; | &nbsp; 💻 [GitHub](https://github.com/vaishnaviteja05/CareerUpdates)
-
+- **AI Study Buddy** - [Live App](https://study-buddy-online-ungxfdzlmgsdvxsne228xx.streamlit.app/) [GitHub](https://github.com/vaishnaviteja05/study-buddy-online)
+- **FallAlert** - [Live App](https://fall-alert.vercel.app/) [GitHub](https://github.com/vaishnaviteja05/IoT-FallAlert)
+- **CareerUpdates** - [Live App](https://careerupdates.vercel.app/) [GitHub](https://github.com/vaishnaviteja05/CareerUpdates)
 
 ## 🛠️ Skills
 
