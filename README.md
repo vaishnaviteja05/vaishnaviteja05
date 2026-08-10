@@ -9,19 +9,14 @@ systems.
 ## 🔗 Projects
 
 ### 📚 AI Study Buddy
-
-🌐 [Live App](https://study-buddy-online-ungxfdzlmgsdvxsne228xx.streamlit.app/)  
-💻 [GitHub Repository](https://github.com/vaishnaviteja05/study-buddy-online)
+🌐 [Live App](https://study-buddy-online-ungxfdzlmgsdvxsne228xx.streamlit.app/) &nbsp; | &nbsp; 💻 [GitHub](https://github.com/vaishnaviteja05/study-buddy-online)
 
 ### 🚨 FallAlert
-
-🌐 [Live App](https://fall-alert.vercel.app/)  
-💻 [GitHub Repository](https://github.com/vaishnaviteja05/IoT-FallAlert)
+🌐 [Live App](https://fall-alert.vercel.app/) &nbsp; | &nbsp; 💻 [GitHub](https://github.com/vaishnaviteja05/IoT-FallAlert)
 
 ### 💼 CareerUpdates
+🌐 [Live App](https://careerupdates.vercel.app/) &nbsp; | &nbsp; 💻 [GitHub](https://github.com/vaishnaviteja05/CareerUpdates)
 
-🌐 [Live App](https://careerupdates.vercel.app/)  
-💻 [GitHub Repository](https://github.com/vaishnaviteja05/CareerUpdates)
 
 ## 🛠️ Skills
 
@@ -30,6 +25,4 @@ Generative AI • Machine Learning • NLP • Supabase • MongoDB • ESP32 �
 
 ## 🤝 Connect With Me
 
-- [LinkedIn](www.linkedin.com/in/vaishnavi-teja)
-- [GitHub](https://github.com/vaishnaviteja05)
-- [Email](vaishnaviteja8052@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/vaishnavi-teja) &nbsp; | &nbsp; 💻 [GitHub](https://github.com/vaishnaviteja05) &nbsp; | &nbsp; 📧 [Email](mailto:vaishnaviteja8052@gmail.com)
