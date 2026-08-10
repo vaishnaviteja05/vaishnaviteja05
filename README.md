@@ -6,7 +6,7 @@ technologies. I enjoy building practical solutions, learning new
 technologies, and exploring the intersection of software, AI, and embedded
 systems.
 
-## 🟢 Live
+## 🚀 Featured Projects
 
 - **AI Study Buddy** - [Live App](https://study-buddy-online-ungxfdzlmgsdvxsne228xx.streamlit.app/) [GitHub](https://github.com/vaishnaviteja05/study-buddy-online)
 - **FallAlert** - [Live App](https://fall-alert.vercel.app/) [GitHub](https://github.com/vaishnaviteja05/IoT-FallAlert)
